@@ -1,0 +1,1247 @@
+{
+ "schema": "aoa-site-city/1",
+ "site": {
+  "name": "michaelsieler.com",
+  "url": "https://www.michaelsieler.com/",
+  "commit": "9867962",
+  "as_of": "2026-12-24"
+ },
+ "districts": [
+  {
+   "id": "square",
+   "kind": "town_square",
+   "title": "Home and About me",
+   "url": "https://www.michaelsieler.com/",
+   "text": "Hi, I'm Michael Sieler, a microbiome scientist who studies how gut microbes shape animal behavior.",
+   "image": "images/Media/images/SofieandI__2025.webp",
+   "blocks": [
+    {
+     "id": "square:square",
+     "title": "Town square",
+     "url": "https://www.michaelsieler.com/",
+     "buildings": [
+      {
+       "id": "square:town-hall",
+       "kind": "town_hall",
+       "title": "About me",
+       "text": "My name is Michael Sieler. I earned my Ph.D. in Microbiology from Oregon State University in 2025. I am a postdoctoral researcher in the Liberti Lab in the Department of Genetics and Evolution at the University of Geneva in Switzerland.",
+       "url": "https://www.michaelsieler.com/AboutMe.html",
+       "image": "images/Media/images/Headshot_MichaelSieler__2025.webp"
+      },
+      {
+       "id": "square:notice-board",
+       "kind": "notice_board",
+       "title": "Latest",
+       "url": "https://www.michaelsieler.com/#latest",
+       "notices": [
+        {
+         "when": "Dec 2026",
+         "kind": "Project",
+         "title": "Age of Agents",
+         "link": "https://www.michaelsieler.com/AgeOfAgents/index.html"
+        },
+        {
+         "when": "Jul 2026",
+         "kind": "Poster",
+         "title": "Unraveling how gut microbiota influence nurse-to-forager behavioral emergence in honeybees",
+         "link": "https://www.michaelsieler.com/Publications/Presentations/IUSSI_Poster2026.html"
+        },
+        {
+         "when": "2026",
+         "kind": "Appointment",
+         "title": "Liberti Lab",
+         "link": "https://genev.unige.ch/research/laboratory/joanito-liberti"
+        },
+        {
+         "when": "2026",
+         "kind": "Preprint",
+         "title": "Historical contingency shapes zebrafish host-microbiome responses to a subsequent biotic challenge",
+         "link": "https://doi.org/10.64898/2026.07.05.734762"
+        },
+        {
+         "when": "2025",
+         "kind": "Paper",
+         "title": "Modeling the zebrafish gut microbiome's resistance and sensitivity to climate change and parasite infection",
+         "link": "https://doi.org/10.3389/frmbi.2025.1605168"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "kind": "workshop_row",
+   "title": "Experience",
+   "url": "https://www.michaelsieler.com/Experience/experience.html",
+   "image": "images/Media/images/SampleCollecting__2025.png",
+   "blocks": [
+    {
+     "id": "experience:education",
+     "title": "Education",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#education",
+     "buildings": [
+      {
+       "id": "experience:oregon-state-university-2025",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Ph.D. Microbiology",
+       "date": "Sept 2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Ph.D. Microbiology (GPA: 3.95)",
+        "Dissertation: Defining the context dependence of how the zebrafish (Danio rerio) gut microbiome responds to environmental stressors PDF",
+        "Advised by Dr. Thomas J. Sharpton"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#education"
+      },
+      {
+       "id": "experience:oregon-state-university-2020",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "B.Sc. Bioresource Research",
+       "date": "June 2020",
+       "year": 2020,
+       "place": "",
+       "details": [
+        "B.Sc. Bioresource Research, options in Bioinformatics and Genomics (GPA: 3.82)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#education"
+      }
+     ]
+    },
+    {
+     "id": "experience:research-appointments",
+     "title": "Research Appointments",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments",
+     "buildings": [
+      {
+       "id": "experience:university-of-geneva-2026",
+       "kind": "workshop",
+       "title": "University of Geneva",
+       "subtitle": "Postdoctoral Researcher",
+       "date": "2026–Present",
+       "year": 2026,
+       "place": "",
+       "details": [
+        "Liberti Lab, Department of Genetics and Evolution. Geneva, Switzerland.",
+        "Research focus in gut microbiota–brain axis of eusocial bee model systems",
+        "See in-prep bumblebee microbiome work on the Publications page"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      },
+      {
+       "id": "experience:oregon-state-university-2025-2",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Postdoctoral Researcher",
+       "date": "2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Department of Microbiology, Oregon State University. Corvallis, OR.",
+        "Sharpton Lab — microbiome data science"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      },
+      {
+       "id": "experience:oregon-state-university-2025-3",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Ph.D. Graduate Student Researcher",
+       "date": "2020–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Department of Microbiology, Oregon State University. Corvallis, OR.",
+        "Advised by Dr. Thomas J. Sharpton",
+        "Research focus in host-associated microbiome stability to environmental stressors"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      },
+      {
+       "id": "experience:pacific-northwest-national-laboratory-2024",
+       "kind": "workshop",
+       "title": "Pacific Northwest National Laboratory",
+       "subtitle": "Ph.D. Intern",
+       "date": "2023–2024",
+       "year": 2024,
+       "place": "",
+       "details": [
+        "Richland, WA.",
+        "Mentors: Lisa Bramer and Kelly Stratton",
+        "Research focus in metabolomic data science and bioinformatics"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      },
+      {
+       "id": "experience:oregon-state-university-2020-2",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Undergraduate Student Researcher",
+       "date": "2018–2020",
+       "year": 2020,
+       "place": "",
+       "details": [
+        "Department of Microbiology, Oregon State University. Corvallis, OR.",
+        "Advised by Dr. Thomas J. Sharpton",
+        "Research focus in zebrafish microbiome ecology and bioinformatics"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      },
+      {
+       "id": "experience:oregon-state-university-2018",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Undergraduate Student Researcher",
+       "date": "2017–2018",
+       "year": 2018,
+       "place": "",
+       "details": [
+        "Department of Pharmacy, Oregon State University. Corvallis, OR.",
+        "Advised by Dr. Taifo Mahmud",
+        "Research focus in identifying novel antibiotic compounds"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#research-appointments"
+      }
+     ]
+    },
+    {
+     "id": "experience:work",
+     "title": "Work",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#work",
+     "buildings": [
+      {
+       "id": "experience:handshakeai-2025",
+       "kind": "workshop",
+       "title": "HandshakeAI",
+       "subtitle": "Expert Biology AI Data Labeler",
+       "date": "2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Contributed biological domain expertise to development of 100+ LLM prompts and evaluation tasks for scientific AI applications",
+        "Improved biological accuracy, consistency, and scientific reasoning in AI-generated outputs through expert review and feedback"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#work"
+      },
+      {
+       "id": "experience:microbiome-data-analytics-boot-camp-2025",
+       "kind": "workshop",
+       "title": "Microbiome Data Analytics Boot Camp",
+       "subtitle": "Skills for Health and Research Professionals (SHARP), Columbia University",
+       "date": "2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "\"Planning, generating, and analyzing 16S rRNA gene sequencing surveys\"",
+        "Supported workshop participants and lecturers in microbiome data analysis and pedagogy"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#work"
+      },
+      {
+       "id": "experience:national-microbiome-data-collaborative-2025",
+       "kind": "workshop",
+       "title": "National Microbiome Data Collaborative",
+       "subtitle": "FAIR Microbiome Data Fellow",
+       "date": "2024–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Recognized for early career contributions promoting findable, accessible, interoperable, and reusable (FAIR) microbiome research data and workflows",
+        "Led workshops on metadata standards and submission portals; trained researchers in reproducible microbiome research workflows"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#work"
+      },
+      {
+       "id": "experience:pacific-northwest-national-laboratory-2024-2",
+       "kind": "workshop",
+       "title": "Pacific Northwest National Laboratory",
+       "subtitle": "Ph.D. Bioinformatics Intern",
+       "date": "2023–2024",
+       "year": 2024,
+       "place": "",
+       "details": [
+        "Projects:",
+        "Batch effect correction algorithm (BECA) evaluation",
+        "Bioinformatically processed and analyzed 200+ lipidomic samples; evaluated 12 commonly used BECA methods using ground truth from a designed experiment",
+        "Tools used:",
+        "R"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#work"
+      }
+     ]
+    },
+    {
+     "id": "experience:teaching",
+     "title": "Teaching",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#teaching",
+     "buildings": [
+      {
+       "id": "experience:university-of-geneva-2026-2",
+       "kind": "workshop",
+       "title": "University of Geneva",
+       "subtitle": "Postdoctoral Fellow, Co-instructor",
+       "date": "2026",
+       "year": 2026,
+       "place": "",
+       "details": [
+        "Microbiome Analysis (co-instructor)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#teaching"
+      },
+      {
+       "id": "experience:oregon-state-university-2023",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "Graduate Teaching Assistant",
+       "date": "2021–2023",
+       "year": 2023,
+       "place": "",
+       "details": [
+        "General Microbiology Lab (MB 303, Spring)",
+        "Human Microbiome (MB 436, Spring)",
+        "Introduction to Microbiology (MB 230, Spring)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#teaching"
+      }
+     ]
+    },
+    {
+     "id": "experience:mentorship",
+     "title": "Mentorship",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#mentorship",
+     "buildings": [
+      {
+       "id": "experience:university-of-geneva-2026-3",
+       "kind": "workshop",
+       "title": "University of Geneva",
+       "subtitle": "",
+       "date": "2026–Present",
+       "year": 2026,
+       "place": "",
+       "details": [
+        "Genetics and Evolution Ph.D. and master's students"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#mentorship"
+      },
+      {
+       "id": "experience:oregon-state-university-2025-4",
+       "kind": "workshop",
+       "title": "Oregon State University",
+       "subtitle": "",
+       "date": "2023–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Microbiology Ph.D. and undergraduate students"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#mentorship"
+      }
+     ]
+    },
+    {
+     "id": "experience:awards-honors-fellowships",
+     "title": "Awards, Honors & Fellowships",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships",
+     "buildings": [
+      {
+       "id": "experience:osu-scholarly-presentation-award-2024",
+       "kind": "workshop",
+       "title": "OSU Scholarly Presentation Award",
+       "subtitle": "Competitive Funding Recipient",
+       "date": "2024",
+       "year": 2024,
+       "place": "",
+       "details": [
+        "Awarded competitive funding to support graduate students presenting their research at professional conferences."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships"
+      },
+      {
+       "id": "experience:oregon-department-of-fish-and-wildlife-fish-heal-2025",
+       "kind": "workshop",
+       "title": "Oregon Department of Fish and Wildlife Fish Health Graduate Research Fellowship",
+       "subtitle": "Fish Health Graduate Research Fellow",
+       "date": "2023–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Recognized for research in Microbiology at Oregon State University, focusing on fish health issues to benefit Oregon's fish populations."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships"
+      },
+      {
+       "id": "experience:nmdc-ambassador-2025",
+       "kind": "workshop",
+       "title": "NMDC Ambassador",
+       "subtitle": "Ambassador",
+       "date": "2024–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Recognized for early career contributions promoting findable, accessible, interoperable, and reusable (FAIR) microbiome research data and workflows; led workshops on metadata standards and submission …"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships"
+      },
+      {
+       "id": "experience:oregon-museum-of-science-and-industry-2022",
+       "kind": "workshop",
+       "title": "Oregon Museum of Science and Industry",
+       "subtitle": "Science Communication Fellow",
+       "date": "2020–2022",
+       "year": 2022,
+       "place": "",
+       "details": [
+        "Received certified training in informal science education and engagement with public audiences to increase their understanding of STEM research."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships"
+      },
+      {
+       "id": "experience:arcs-foundation-2023",
+       "kind": "workshop",
+       "title": "ARCS Foundation",
+       "subtitle": "ARCS Scholar",
+       "date": "2020–2023",
+       "year": 2023,
+       "place": "",
+       "details": [
+        "Recognized for early significant contributions to scientific research."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#awards-honors-fellowships"
+      }
+     ]
+    },
+    {
+     "id": "experience:professional-affiliations-and-service",
+     "title": "Professional Affiliations and Service",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#professional-affiliations-and-service",
+     "buildings": [
+      {
+       "id": "experience:leidholdt-microbiology-summer-camp-2025",
+       "kind": "workshop",
+       "title": "Leidholdt Microbiology Summer Camp",
+       "subtitle": "Camp Mentor",
+       "date": "2022, 2024, 2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Department of Microbiology, Oregon State University. Corvallis, OR.",
+        "Supervised 20 high school students from historically underrepresented backgrounds in learning laboratory techniques."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#professional-affiliations-and-service"
+      },
+      {
+       "id": "experience:food-and-nutrition-special-interest-section-2025",
+       "kind": "workshop",
+       "title": "Food and Nutrition Special Interest Section",
+       "subtitle": "Founding Section Member",
+       "date": "2023–2025",
+       "year": 2025,
+       "place": "",
+       "details": [
+        "Oregon Public Health Association. Portland, OR."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#professional-affiliations-and-service"
+      },
+      {
+       "id": "experience:microbes-and-social-equity-working-group-2022",
+       "kind": "workshop",
+       "title": "Microbes and Social Equity Working Group",
+       "subtitle": "Member",
+       "date": "2022–Present",
+       "year": 2022,
+       "place": "",
+       "details": [],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#professional-affiliations-and-service"
+      },
+      {
+       "id": "experience:microbiology-graduate-student-association-2023",
+       "kind": "workshop",
+       "title": "Microbiology Graduate Student Association",
+       "subtitle": "President",
+       "date": "2022–2023",
+       "year": 2023,
+       "place": "",
+       "details": [
+        "Oregon State University. Corvallis, OR."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#professional-affiliations-and-service"
+      }
+     ]
+    },
+    {
+     "id": "experience:certificates",
+     "title": "Certificates",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#certificates",
+     "buildings": [
+      {
+       "id": "experience:data-science-and-machine-learning-bootcamp-with-2021",
+       "kind": "workshop",
+       "title": "Data Science and Machine Learning Bootcamp with R",
+       "subtitle": "",
+       "date": "2021",
+       "year": 2021,
+       "place": "",
+       "details": [
+        "Program with R to wrangle, clean, analyze, and visualize data.",
+        "Apply advanced statistics and machine learning to gain useful insights."
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#certificates"
+      }
+     ]
+    },
+    {
+     "id": "experience:skills",
+     "title": "Skills",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#skills",
+     "buildings": [
+      {
+       "id": "experience:skills-programming",
+       "kind": "stall",
+       "title": "Programming",
+       "tools": [
+        "R",
+        "Python",
+        "Bash/Unix",
+        "Git",
+        "HTML & CSS",
+        "C++ (Unity)",
+        "C# (Unity)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      },
+      {
+       "id": "experience:skills-statistics-and-data-analytics",
+       "kind": "stall",
+       "title": "Statistics and Data Analytics",
+       "tools": [
+        "Machine learning",
+        "Multivariate regression",
+        "Model building and selection",
+        "Longitudinal data analysis",
+        "Data visualization (ggplot2, Plotly, R Shiny)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      },
+      {
+       "id": "experience:skills-bioinformatics",
+       "kind": "stall",
+       "title": "Bioinformatics",
+       "tools": [
+        "nf-core pipelines",
+        "16S sequencing",
+        "Transcriptomics",
+        "Metagenomics",
+        "Metabolomics",
+        "Phylogenetics",
+        "Batch effect correction algorithms",
+        "DADA2, Phyloseq"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      },
+      {
+       "id": "experience:skills-molecular-biology",
+       "kind": "stall",
+       "title": "Molecular Biology",
+       "tools": [
+        "Zebrafish husbandry",
+        "Germ-free derivation",
+        "DNA extraction",
+        "PCR amplification",
+        "Gel electrophoresis",
+        "Bacterial culturing"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      },
+      {
+       "id": "experience:skills-other",
+       "kind": "stall",
+       "title": "Other",
+       "tools": [
+        "Microsoft Office Suite",
+        "Adobe Suite",
+        "Reproducible workflows",
+        "FAIR data practices"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      },
+      {
+       "id": "experience:skills-languages",
+       "kind": "signpost",
+       "title": "Languages",
+       "tools": [
+        "English (native)",
+        "German (B2, intermediate; previously evaluated at C1 by the Goethe-Institut, 2011)",
+        "Spanish (A1, beginner)"
+       ],
+       "url": "https://www.michaelsieler.com/Experience/experience.html#skills"
+      }
+     ]
+    },
+    {
+     "id": "experience:peer-review",
+     "title": "Peer Review",
+     "url": "https://www.michaelsieler.com/Experience/experience.html",
+     "buildings": [
+      {
+       "id": "experience:reviewers-desk",
+       "kind": "reviewers_desk",
+       "title": "Reviewer's desk",
+       "url": "https://www.michaelsieler.com/Experience/experience.html",
+       "exhibits": [
+        {
+         "title": "Peer review",
+         "venue": "Cell",
+         "year": 2026,
+         "place": "",
+         "links": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "experience:download-resume-cv",
+     "title": "Download Resume & CV",
+     "url": "https://www.michaelsieler.com/Experience/experience.html#download-resume-cv",
+     "buildings": [
+      {
+       "id": "experience:download-resume-cv",
+       "kind": "records_office",
+       "title": "Resume & CV",
+       "url": "https://www.michaelsieler.com/Experience/experience.html#download-resume-cv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "publications",
+   "kind": "museum_quarter",
+   "title": "Publications",
+   "url": "https://www.michaelsieler.com/Publications/publications.html",
+   "blocks": [
+    {
+     "id": "publications:peer-reviewed-publications",
+     "title": "Peer-Reviewed Publications",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications",
+     "buildings": [
+      {
+       "id": "publications:sieler-2025",
+       "kind": "monument",
+       "title": "Modeling the zebrafish gut microbiome’s resistance and sensitivity to climate change and parasite infection",
+       "label": "Sieler 2025",
+       "venue": "Frontiers in Microbiomes",
+       "year": 2025,
+       "doi": "https://doi.org/10.3389/frmbi.2025.1605168",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:hammer-2024",
+       "kind": "monument",
+       "title": "Gut microbiota metabolically mediate intestinal helminth infection in zebrafish",
+       "label": "Hammer 2024",
+       "venue": "mSystems",
+       "year": 2024,
+       "doi": "https://doi.org/10.1128/msystems.00545-24",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:stagaman-2024",
+       "kind": "monument",
+       "title": "The zebrafish gut microbiome influences benzo[a]pyrene developmental neurobehavioral toxicity",
+       "label": "Stagaman 2024",
+       "venue": "Scientific Reports",
+       "year": 2024,
+       "doi": "https://doi.org/10.1038/s41598-024-65610-3",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:sieler-2023",
+       "kind": "monument",
+       "title": "Disentangling the link between zebrafish diet, gut microbiome succession, and Mycobacterium chelonae infection",
+       "label": "Sieler 2023",
+       "venue": "Animal Microbiome",
+       "year": 2023,
+       "doi": "https://doi.org/10.1186/s42523-023-00254-8",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:szule-2022",
+       "kind": "monument",
+       "title": "Early enteric and hepatic responses to ingestion of polystyrene nanospheres from water in C57BL/6 mice",
+       "label": "Szule 2022",
+       "venue": "Frontiers in Water",
+       "year": 2022,
+       "doi": "https://doi.org/10.3389/frwa.2022.925781",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:david-2022",
+       "kind": "monument",
+       "title": "Revealing General Patterns of Microbiomes That Transcend Systems: Potential and Challenges of Deep Transfer Learning",
+       "label": "David 2022",
+       "venue": "mSystems",
+       "year": 2022,
+       "doi": "https://doi.org/10.1128/msystems.01058-21",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      },
+      {
+       "id": "publications:sharpton-2021",
+       "kind": "monument",
+       "title": "Phylogenetic Integration Reveals the Zebrafish Core Microbiome and Its Sensitivity to Environmental Exposures",
+       "label": "Sharpton 2021",
+       "venue": "Toxics",
+       "year": 2021,
+       "doi": "https://doi.org/10.3390/toxics9010010",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#peer-reviewed-publications"
+      }
+     ]
+    },
+    {
+     "id": "publications:preprints",
+     "title": "Preprints",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#preprints",
+     "buildings": [
+      {
+       "id": "publications:sieler-2026",
+       "kind": "draft_house",
+       "title": "Historical contingency shapes zebrafish host-microbiome responses to a subsequent biotic challenge",
+       "label": "Sieler 2026",
+       "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+       "year": 2026,
+       "doi": "https://doi.org/10.64898/2026.07.05.734762",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#preprints"
+      },
+      {
+       "id": "publications:lance-2026",
+       "kind": "draft_house",
+       "title": "Host genetics influence parasite infection severity and gut-microbiome response to parasite exposure in zebrafish",
+       "label": "Lance 2026",
+       "venue": "Research Square",
+       "year": 2026,
+       "doi": "https://doi.org/10.21203/rs.3.rs-10385040/v1",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#preprints"
+      }
+     ]
+    },
+    {
+     "id": "publications:in-prep-publications",
+     "title": "In-prep Publications",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#in-prep-publications",
+     "buildings": [
+      {
+       "id": "publications:calderoni-using-fecal-samples-as-a-reliable-prox",
+       "kind": "scaffold_plot",
+       "title": "Using fecal samples as a reliable proxy for bumblebee (Bombus terrestris) gut microbiota community analysis",
+       "label": "Calderoni",
+       "venue": "In prep",
+       "year": null,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#in-prep-publications"
+      },
+      {
+       "id": "publications:sieler-system-agnostic-dynamical-microbiome-meas",
+       "kind": "scaffold_plot",
+       "title": "System-Agnostic Dynamical Microbiome Measures (SADMMs) for longitudinal multi-study and -system microbiome analysis",
+       "label": "Sieler",
+       "venue": "In prep",
+       "year": null,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#in-prep-publications"
+      },
+      {
+       "id": "publications:lance-investigating-the-interaction-of-host-gene",
+       "kind": "scaffold_plot",
+       "title": "Investigating the interaction of host genetics and parasite burden on the microbiome in zebrafish",
+       "label": "Lance",
+       "venue": "In prep",
+       "year": null,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#in-prep-publications"
+      },
+      {
+       "id": "publications:leach-analyzing-batch-effect-correction-algorith",
+       "kind": "scaffold_plot",
+       "title": "Analyzing batch effect correction algorithms for small molecule data using ground truth from a designed experiment",
+       "label": "Leach",
+       "venue": "In prep",
+       "year": null,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#in-prep-publications"
+      }
+     ]
+    },
+    {
+     "id": "publications:presentations",
+     "title": "Presentations",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#presentations",
+     "buildings": [
+      {
+       "id": "publications:amphitheater",
+       "kind": "amphitheater",
+       "title": "Amphitheater: talks",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#presentations",
+       "image": "images/Media/images/Presentation__2025.png",
+       "exhibits": [
+        {
+         "title": "Defining the context dependence of how the zebrafish gut microbiome responds to environmental stressors",
+         "venue": "Invited Seminar, Department of Genetics and Evolution, University of Geneva",
+         "year": 2025,
+         "place": "Geneva, Switzerland",
+         "links": []
+        },
+        {
+         "title": "Defining the context dependence of how the zebrafish gut microbiome responds to environmental stressors",
+         "venue": "Invited Seminar, Institute of Molecular Biology, University of Oregon",
+         "year": 2025,
+         "place": "Eugene, OR",
+         "links": []
+        },
+        {
+         "title": "Modelling the gut microbiome's resistance and resilience to climate change and infection in zebrafish",
+         "venue": "Connecting Microbiome Communities",
+         "year": 2024,
+         "place": "San Diego, CA",
+         "links": [
+          "https://sim.confex.com/sim/cmic2024/meetingapp.cgi/Paper/50975"
+         ]
+        },
+        {
+         "title": "Modelling the gut microbiome's resistance and resilience to climate change and infection in zebrafish",
+         "venue": "Beneficial Microbes Conference",
+         "year": 2024,
+         "place": "Madison, WI",
+         "links": []
+        },
+        {
+         "title": "Choice of batch correction method is an important factor in small molecule study",
+         "venue": "Metabolomics Association of North America",
+         "year": 2023,
+         "place": "Columbia, MO",
+         "links": []
+        },
+        {
+         "title": "Effects of diet on growth and the microbiome",
+         "venue": "Aquaculture",
+         "year": 2022,
+         "place": "San Diego, CA",
+         "links": []
+        },
+        {
+         "title": "Zebrafish laboratory diets differentially alter gut microbiota composition",
+         "venue": "3rd Intl. Fish Microbiota Workshop, Chinese Academy of Agriculture Sciences",
+         "year": 2021,
+         "place": "Beijing, China (remote)",
+         "links": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "publications:conference-posters",
+     "title": "Conference Posters",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#conference-posters",
+     "buildings": [
+      {
+       "id": "publications:gallery",
+       "kind": "gallery",
+       "title": "Gallery: posters",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#conference-posters",
+       "image": "images/Media/images/Poster__2025.png",
+       "exhibits": [
+        {
+         "title": "Unraveling how gut microbiota influence nurse-to-forager behavioral emergence in honeybees",
+         "venue": "XX International Congress of the International Union for the Study of Social Insects (IUSSI)",
+         "year": 2026,
+         "place": "Freiburg, Germany",
+         "links": [
+          "https://www.michaelsieler.com/Publications/Presentations/IUSSI_Poster2026.html"
+         ]
+        },
+        {
+         "title": "Ecological, Developmental, and Social Determinants of Microbial Transmission in the Semelparous Eusocial Bee Bombus terrestris",
+         "venue": "Biology26 Conference, University of Neuchâtel",
+         "year": 2026,
+         "place": "Neuchâtel, Switzerland",
+         "links": []
+        },
+        {
+         "title": "Modelling the Gut Microbiome's Resistance and Resilience to Climate Change and Infection in Zebrafish",
+         "venue": "College of Science Graduate Science Research Showcase, Oregon State University",
+         "year": 2025,
+         "place": "Corvallis, OR",
+         "links": []
+        },
+        {
+         "title": "The human gut microbiome at the intersection of public health and social equity",
+         "venue": "Oregon Public Health Association",
+         "year": 2024,
+         "place": "Corvallis, OR",
+         "links": [
+          "https://www.michaelsieler.com/Publications/Presentations/OPHA_Poster2024.html"
+         ]
+        },
+        {
+         "title": "How do external environmental factors impact the gut microbiome to influence host health?",
+         "venue": "ARCS Foundation",
+         "year": 2022,
+         "place": "Portland, OR",
+         "links": [
+          "https://www.michaelsieler.com/Publications/Presentations/ARCS_Poster2022.html"
+         ]
+        },
+        {
+         "title": "The Gut Microbiome Drives Benzo[a]pyrene's Impact on Zebrafish Behavioral Development",
+         "venue": "2nd Intl. Fish Microbiota Workshop, University of Oregon",
+         "year": 2019,
+         "place": "Eugene, OR",
+         "links": []
+        },
+        {
+         "title": "The Gut Microbiome Drives Benzo[a]pyrene's Impact on Zebrafish Behavioral Development",
+         "venue": "CAS Student Showcase, Oregon State University",
+         "year": 2019,
+         "place": "Corvallis, OR",
+         "links": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "publications:conference-panels",
+     "title": "Conference Panels",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#conference-panels",
+     "buildings": [
+      {
+       "id": "publications:podium",
+       "kind": "podium",
+       "title": "Podium: panels",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#conference-panels",
+       "image": null,
+       "exhibits": [
+        {
+         "title": "The Importance of Inclusive Practices in Microbiome Science",
+         "venue": "Beneficial Microbes",
+         "year": 2024,
+         "place": "Madison, WI",
+         "links": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "publications:workshops",
+     "title": "Workshops",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#workshops",
+     "buildings": [
+      {
+       "id": "publications:trainer-hall",
+       "kind": "trainer_hall",
+       "title": "Trainer hall: workshops",
+       "url": "https://www.michaelsieler.com/Publications/publications.html#workshops",
+       "image": "images/Media/images/Workshop__2024.png",
+       "exhibits": [
+        {
+         "title": "Microbiome Data Analytics Boot Camp: Planning, generating, and analyzing 16S rRNA gene sequencing surveys",
+         "venue": "Columbia University (SHARP)",
+         "year": 2025,
+         "place": "Virtual (remote)",
+         "links": [
+          "https://www.publichealth.columbia.edu/academics/non-degree-special-programs/professional-non-degree-programs/skills-health-research-professionals-sharp-training/trainings/microbiome"
+         ]
+        },
+        {
+         "title": "Microbiome Metadata Mastery and Research Training: Equipping the Next Generation of Researchers Across Academia, Government, and Industry",
+         "venue": "Connecting Microbiome Communities",
+         "year": 2024,
+         "place": "San Diego, CA",
+         "links": [
+          "https://sim.confex.com/sim/cmic2024/meetingapp.cgi/Session/5747"
+         ]
+        },
+        {
+         "title": "NMDC: Metadata Standards and Submission Portal for Multi-Omic Analysis",
+         "venue": "Microbiology Department, Oregon State University",
+         "year": 2024,
+         "place": "Corvallis, OR",
+         "links": []
+        },
+        {
+         "title": "ASM professional development series for Oregon microbiologists: Careers in academia vs. industry",
+         "venue": "American Society for Microbiology",
+         "year": 2024,
+         "place": "Corvallis, OR",
+         "links": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "publications:ph-d-dissertation",
+     "title": "Ph.D. Dissertation",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#ph-d-dissertation",
+     "buildings": [
+      {
+       "id": "publications:sieler-2025-2",
+       "kind": "thesis",
+       "title": "Defining the context dependence of how the zebrafish (*Danio rerio*) gut microbiome responds to environmental stressors",
+       "label": "Sieler 2025",
+       "venue": "Oregon State University",
+       "year": 2025,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#ph-d-dissertation",
+       "link": "https://ir.library.oregonstate.edu/concern/graduate_thesis_or_dissertations/d217r0126"
+      }
+     ]
+    },
+    {
+     "id": "publications:undergraduate-thesis",
+     "title": "Undergraduate Thesis",
+     "url": "https://www.michaelsieler.com/Publications/publications.html#undergraduate-thesis",
+     "buildings": [
+      {
+       "id": "publications:sieler-2020",
+       "kind": "thesis",
+       "title": "The Gut Microbiome Drives Benzo[a]pyrene's Impact on Zebrafish Behavioral Development",
+       "label": "Sieler 2020",
+       "venue": "Oregon State University",
+       "year": 2020,
+       "doi": null,
+       "url": "https://www.michaelsieler.com/Publications/publications.html#undergraduate-thesis",
+       "link": "https://bit.ly/3v3VndE"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "kind": "forge_quarter",
+   "title": "Projects",
+   "url": "https://www.michaelsieler.com/Projects/projects.html",
+   "blocks": [
+    {
+     "id": "projects:software",
+     "title": "Software",
+     "url": "https://www.michaelsieler.com/Projects/projects.html#software",
+     "buildings": [
+      {
+       "id": "projects:age-of-agents",
+       "kind": "forge",
+       "title": "Age of Agents",
+       "text": "Age of Agents is a game I am building that draws research work as a living town, seen from above like a city in a strategy game. Plans become districts, files become buildings, and the AI agents helping with the work are the townspeople. On its page you can walk through a demo of the town built from my CV here.",
+       "tools": [
+        "Python (reading project files and building the town)",
+        "JavaScript, Phaser and Vite (the map in the browser)",
+        "Claude Code (the AI agents the town keeps track of)"
+       ],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#age-of-agents",
+       "image": "images/Media/images/AgeOfAgents__demo.png",
+       "media": [
+        {
+         "kind": "image",
+         "image": "images/Media/images/AgeOfAgents__demo.png",
+         "alt": "Isometric map of my CV as a town. A road runs from a dock and a stone town hall past streets labeled Education, Research Appointments, Publications, Teaching and Mentorship, Skills and Service to a green Creative Quarter of projects."
+        }
+       ],
+       "link": "https://www.michaelsieler.com/AgeOfAgents/index.html"
+      },
+      {
+       "id": "projects:flappy-poop",
+       "kind": "forge",
+       "title": "Flappy Poop",
+       "text": "Flappy Poop is a browser game I designed and drew: fly through the gut from the stomach to the rectum, and turn on education mode for quiz cards about the gut and its microbes.",
+       "tools": [],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#flappy-poop",
+       "image": null,
+       "media": [],
+       "link": "https://sielerjm.github.io/flappy-poop/"
+      }
+     ]
+    },
+    {
+     "id": "projects:research-related",
+     "title": "Research-related",
+     "url": "https://www.michaelsieler.com/Projects/projects.html#research-related",
+     "buildings": [
+      {
+       "id": "projects:microbiome-diversity-r-shiny-app",
+       "kind": "forge",
+       "title": "Microbiome Diversity R Shiny App",
+       "text": "Microbiome Diversity R Shiny App is a proof-of-concept AI-powered interface that users can use to explore, analyze, and visualize microbiome data.",
+       "tools": [
+        "R (data analysis, visualization)",
+        "RShiny (web application development)",
+        "HuggingFace API (LLM)"
+       ],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#microbiome-diversity-r-shiny-app",
+       "image": "images/_static/videos/MicrobiomeRshinyApp.poster.jpg",
+       "media": [
+        {
+         "kind": "clip",
+         "webm": "images/_static/videos/MicrobiomeRshinyApp.webm",
+         "mp4": "images/_static/videos/MicrobiomeRshinyApp.mp4",
+         "alt": "",
+         "image": "images/_static/videos/MicrobiomeRshinyApp.poster.jpg"
+        }
+       ],
+       "link": "https://michael-sieler.shinyapps.io/MicrobiomeDiversityShinyApp/"
+      },
+      {
+       "id": "projects:experimental-schematic-figure-designs",
+       "kind": "forge",
+       "title": "Experimental Schematic Figure Designs",
+       "text": "Microbiome research experiments can be complicated involving multiple and combined treatment groups, longitidunal sampling, and multi-omic data. Taking inspiration from subway maps, I have designed figures to clearly and effectively communicate complex experimental designs and results. Below are some examples of …",
+       "tools": [],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#experimental-schematic-figure-designs",
+       "image": "images/_static/schematics/Sieler2023__Schematic.webp",
+       "media": [
+        {
+         "kind": "image",
+         "image": "images/_static/schematics/Sieler2023__Schematic.webp",
+         "alt": "Study design, Sieler 2023: zebrafish start unassigned in the nursery, move to one of three diets (Gemma, Watts, ZIRC) at 30 days, and at 129 days each diet group splits into pathogen-exposed and control fish, sampled to day 214"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/schematics/Hammer2024__Schematic.webp",
+         "alt": "Study design, Hammer 2024: unexposed zebrafish get an antibiotic or a control treatment, then each group splits into parasite-exposed and control fish, with fecal 16S, metabolome and histopathology sampling up to 29 days after exposure"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/schematics/Sieler2025__Schematic.webp",
+         "alt": "Study design, Sieler 2025: zebrafish kept at 28, 32 or 35 °C, each temperature split into parasite-exposed and control fish, with fecal and histopathology samples at days 0, 14, 21, 28 and 42 after exposure"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/schematics/Sieler2026__Schematic.webp",
+         "alt": "Study design, Sieler 2026: zebrafish pass through four stages, an antibiotic or control, then high or ambient temperature, then parasite or control, with fecal and gut samples from day 0 to day 60"
+        }
+       ],
+       "link": null
+      },
+      {
+       "id": "projects:gut-microbiome-centered-framework",
+       "kind": "forge",
+       "title": "Gut Microbiome Centered Framework",
+       "text": "This poster a work in progress and an attempt to bridge public health and social equity issues by using what I'm calling a gut microbiome-centered framework. The gut microbiome (GMB)—a diverse community of microorganisms in the gastrointestinal tract—plays a crucial role in human health by aiding digestion, modulating …",
+       "tools": [
+        "Adobe Illustrator & Affinity Designer (graphic design)"
+       ],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#gut-microbiome-centered-framework",
+       "image": "images/Media/presentations/OPHA_Poster2024__web.jpg",
+       "media": [
+        {
+         "kind": "image",
+         "image": "images/Media/presentations/OPHA_Poster2024__web.jpg",
+         "alt": "OPHA 80th Annual Conference 2024 Poster"
+        }
+       ],
+       "link": null
+      }
+     ]
+    },
+    {
+     "id": "projects:creative",
+     "title": "Creative",
+     "url": "https://www.michaelsieler.com/Projects/projects.html#creative",
+     "buildings": [
+      {
+       "id": "projects:gutmichaelbiome",
+       "kind": "forge",
+       "title": "GutMichaelBiome",
+       "text": "GutMichaelBiome is a play on words of \"Gut Microbiome and Michael.\" To express my creativity and passion for sharing and communicating microbiome science through humor, I created a sticker-of-the-month club, where each month I send 20+ (and counting) members a new sticker that I designed based on a microbiome or …",
+       "tools": [],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#gutmichaelbiome",
+       "image": "images/_static/gutmichaelbiome/GreetingsFrom_GutMicrobiome__FINAL.webp",
+       "media": [
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/GreetingsFrom_GutMicrobiome__FINAL.webp",
+         "alt": "GutMichaelBiome sticker styled like a vintage postcard: Greetings from your gut microbiome, remember to eat your fiber!"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/EAT_FIBER.webp",
+         "alt": "GutMichaelBiome sticker: an open mouth chewing broccoli between the words Eat Fiber"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/Petridish_Hand.webp",
+         "alt": "GutMichaelBiome sticker: a gloved hand holding a petri dish of colorful bacterial colonies"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/EatFiberTattoo.webp",
+         "alt": "GutMichaelBiome sticker: two fists with Eat Fiber tattooed across the knuckles, gripping a carrot"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/SocraFeces__FINAL.webp",
+         "alt": "GutMichaelBiome sticker: Socrates sitting on a toilet atop a pedestal that reads I poop, therefore I am, SocraFeces"
+        },
+        {
+         "kind": "image",
+         "image": "images/_static/gutmichaelbiome/RolandTheFarter.webp",
+         "alt": "GutMichaelBiome sticker: Roland the Farter, a jester juggling vegetables while letting out a puff of gas"
+        }
+       ],
+       "link": "https://gutmichaelbio.me/"
+      },
+      {
+       "id": "projects:virtual-fish",
+       "kind": "forge",
+       "title": "Virtual Fish",
+       "text": "Virtual Fish (GitHub) is a science communication game developed in collaboration with Dr. Stephen Atkinson (lab website) and Austin Hammer in the department of Microbiology at Oregon State University. Virtual Fish is a tamagotchi-like game where players take care of a fish by feeding it, cleaning its tank, and …",
+       "tools": [
+        "C#, Unity (software development)",
+        "GitHub (version control, game hosting)"
+       ],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#virtual-fish",
+       "image": "images/_static/videos/VirtualFish-Demo.poster.jpg",
+       "media": [
+        {
+         "kind": "clip",
+         "webm": "images/_static/videos/VirtualFish-Demo.webm",
+         "mp4": "images/_static/videos/VirtualFish-Demo.mp4",
+         "alt": "",
+         "image": "images/_static/videos/VirtualFish-Demo.poster.jpg"
+        }
+       ],
+       "link": "https://github.com/OSU-Edu-Games/Virtual-Fish"
+      },
+      {
+       "id": "projects:ceramics",
+       "kind": "forge",
+       "title": "Ceramics",
+       "text": "As a token of my appreciation for guest seminar speakers, collaborators, and friends, I created these ceramic petri dishes. Each one is slightly unique in the streak pattern and glaze coloring.",
+       "tools": [
+        "Clay (art)",
+        "Glaze (art)",
+        "Misc. tools (rolling pin, cookie cutters, extruder)"
+       ],
+       "url": "https://www.michaelsieler.com/Projects/projects.html#ceramics",
+       "image": "images/Media/images/CeramicPetriDish.jpg",
+       "media": [
+        {
+         "kind": "image",
+         "image": "images/Media/images/CeramicPetriDish.jpg",
+         "alt": "Ceramic petri dish"
+        }
+       ],
+       "link": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "scaffolding": []
+}
